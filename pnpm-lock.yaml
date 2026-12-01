@@ -185,10 +185,10 @@ importers:
         version: 8.0.10
       '@babel/eslint-parser':
         specifier: ^8.0.7
-        version: 8.0.7(@babel/core@8.0.10)(eslint@10.14.0(supports-color@8.1.1))
+        version: 8.1.2(@babel/core@8.0.10)(eslint@10.14.0(supports-color@8.1.1))
       '@babel/eslint-plugin':
         specifier: ^8.0.6
-        version: 8.0.6(@babel/core@8.0.10)(@babel/eslint-parser@8.0.7(@babel/core@8.0.10)(eslint@10.14.0(supports-color@8.1.1)))(eslint@10.14.0(supports-color@8.1.1))
+        version: 8.0.6(@babel/core@8.0.10)(@babel/eslint-parser@8.1.2(@babel/core@8.0.10)(eslint@10.14.0(supports-color@8.1.1)))(eslint@10.14.0(supports-color@8.1.1))
       '@babel/plugin-transform-modules-commonjs':
         specifier: ^8.0.1
         version: 8.0.1(@babel/core@8.0.10)
@@ -247,8 +247,8 @@ packages:
     resolution: {integrity: sha512-T6dEcoMJ3L1hyLuNfRXcVlqQrN79kU/SB5bDygVgQNIOUgStdyEGzigtRA9K+9Coh7SZUSt543oWRBxvqYdyuQ==}
     engines: {node: ^22.18.0 || >=24.11.0}
 
-  '@babel/eslint-parser@8.0.7':
-    resolution: {integrity: sha512-ik5I+U64QuQQPohw0A1wVWPR+vTRYVfWBDLOLc1KwZQ2SKayQLD52DgoB3W/kmwc4MP1E37qh7nZuDD9xsKYcA==}
+  '@babel/eslint-parser@8.1.2':
+    resolution: {integrity: sha512-oyB1a5JmJz/Hrw7Qy6c47uAemiD3irqyVyPwGsdzdw7XpdCtKCkmEJqtHnqRSrxiptVJoccrAxU+iDMs9zgeIg==}
     engines: {node: ^22.18.0 || >=24.11.0}
     peerDependencies:
       '@babel/core': ^8.0.0
@@ -1493,7 +1493,7 @@ snapshots:
       obug: 3.0.0
       verkit: 0.5.0
 
-  '@babel/eslint-parser@8.0.7(@babel/core@8.0.10)(eslint@10.14.0(supports-color@8.1.1))':
+  '@babel/eslint-parser@8.1.2(@babel/core@8.0.10)(eslint@10.14.0(supports-color@8.1.1))':
     dependencies:
       '@babel/core': 8.0.10
       eslint: 10.14.0(supports-color@8.1.1)
@@ -1501,10 +1501,10 @@ snapshots:
       eslint-visitor-keys: 5.0.1
       verkit: 0.5.0
 
-  '@babel/eslint-plugin@8.0.6(@babel/core@8.0.10)(@babel/eslint-parser@8.0.7(@babel/core@8.0.10)(eslint@10.14.0(supports-color@8.1.1)))(eslint@10.14.0(supports-color@8.1.1))':
+  '@babel/eslint-plugin@8.0.6(@babel/core@8.0.10)(@babel/eslint-parser@8.1.2(@babel/core@8.0.10)(eslint@10.14.0(supports-color@8.1.1)))(eslint@10.14.0(supports-color@8.1.1))':
     dependencies:
       '@babel/core': 8.0.10
-      '@babel/eslint-parser': 8.0.7(@babel/core@8.0.10)(eslint@10.14.0(supports-color@8.1.1))
+      '@babel/eslint-parser': 8.1.2(@babel/core@8.0.10)(eslint@10.14.0(supports-color@8.1.1))
       eslint: 10.14.0(supports-color@8.1.1)
 
   '@babel/generator@8.0.10':
