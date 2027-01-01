@@ -198,7 +198,7 @@ importers:
     devDependencies:
       '@babel/cli':
         specifier: ^8.1.7
-        version: 8.1.7(@babel/core@8.1.7)
+        version: 8.1.8(@babel/core@8.1.7)
       '@babel/core':
         specifier: ^8.1.7
         version: 8.1.7
@@ -247,8 +247,8 @@ importers:
 
 packages:
 
-  '@babel/cli@8.1.7':
-    resolution: {integrity: sha512-8l/STI2p91zACYlva4EudJTgWJkMXU8V24n1qNnksCAjHh34kmPBgm659CH4T889PFKPXXJTiCPQtAHkDFhMZQ==}
+  '@babel/cli@8.1.8':
+    resolution: {integrity: sha512-7B602GnJ8BEckiKy4/IupM5yF5SCaC7lxHTnNaQhlATV0t1NnBp3grijbona7VUihWJzhxMgnZbYSgYkHdEyXg==}
     engines: {node: ^22.18.0 || >=24.11.0}
     hasBin: true
     peerDependencies:
@@ -1465,7 +1465,7 @@ packages:
 
 snapshots:
 
-  '@babel/cli@8.1.7(@babel/core@8.1.7)':
+  '@babel/cli@8.1.8(@babel/core@8.1.7)':
     dependencies:
       '@babel/core': 8.1.7
       '@jridgewell/trace-mapping': 0.3.31
