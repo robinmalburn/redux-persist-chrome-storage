@@ -219,7 +219,7 @@ importers:
         version: 8.1.5(@babel/core@8.1.7)
       '@babel/register':
         specifier: ^8.1.5
-        version: 8.1.5(@babel/core@8.1.7)
+        version: 8.1.8(@babel/core@8.1.7)
       '@eslint/js':
         specifier: ^10.0.1
         version: 10.0.1(eslint@10.17.0(supports-color@8.1.1))
@@ -727,8 +727,8 @@ packages:
     peerDependencies:
       '@babel/core': ^8.0.0
 
-  '@babel/register@8.1.5':
-    resolution: {integrity: sha512-2lwga+SjKNhBB5OmstBglN/DeNGSbguUaGo4Nx5uXevy8zy3u8rdEu9/CWOyyLvKHTRTrI07J6AIGnGXfF3kmg==}
+  '@babel/register@8.1.8':
+    resolution: {integrity: sha512-j0qPcEPyg7ap00adc8ankTaZvZEh3TQB4IMW6/9/yLU74oaHntr3Emkq9FHWIS04vMc0r0RHcFbElFhUA1nsPw==}
     engines: {node: ^22.18.0 || >=24.11.0}
     peerDependencies:
       '@babel/core': ^8.0.0
@@ -2024,7 +2024,7 @@ snapshots:
       '@babel/types': 8.1.6
       esutils: 2.0.3
 
-  '@babel/register@8.1.5(@babel/core@8.1.7)':
+  '@babel/register@8.1.8(@babel/core@8.1.7)':
     dependencies:
       '@babel/core': 8.1.7
       '@cspotcode/source-map-support': 0.8.1
